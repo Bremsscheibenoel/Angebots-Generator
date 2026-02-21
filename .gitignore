@@ -1,0 +1,15 @@
+.next
+node_modules
+npm-debug.log*
+.env
+.env.local
+.env.production.local
+.env*.local
+dist
+coverage
+data/
+*.pdf
+.vercel/
+
+!.env.example
+!.env.production.example
